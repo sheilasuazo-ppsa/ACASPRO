@@ -1,0 +1,14 @@
+ACAS-PRO/
+│
+├── index.html
+├── dashboard.html
+├── inventory.html
+│
+├── css/
+│   └── style.css
+│
+├── js/
+    ├── firebase.js
+    ├── auth.js
+    ├── inventory.js
+    └── logs.js
